@@ -18,6 +18,7 @@
 | 1 | [muse-android-shell](https://github.com/catbreast/muse-android-shell) | 0 | MIT | 免 root 也能跑，看屏幕、按字点按钮，危险操作弹卡问你，带悬浮球急停 |
 | 2 | [muse-phone-control](https://github.com/geisusu/muse-phone-control) | 6 | MIT | 一键装，付钱和验证码必须停下来问人；反向 SSH + adb 代码级直控，视觉识别只作兜底 |
 | 3 | [muse-local-agent](https://github.com/haoyu8717-ship-it/muse-local-agent) | 9 | MIT | 电脑 + 云服务器 + 手机串成一套，全家桶 |
+| 12（追加） | [droidpod](https://github.com/HyunSeob/droidpod) | 89 | MIT | 一个 APK 把闲置安卓机变成远程 MCP 服务器：内嵌 Tailscale Funnel + OAuth 2.0、无障碍树读屏点按、通知内联回复，免 root 免电脑；敏感 App 守卫默认拦银行/密码管理器，Pause/Revoke 一键断开。早期版，仅一台 POCO X3 Pro 实测 |
 
 ## 💻 接管电脑
 
